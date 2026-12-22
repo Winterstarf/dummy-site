@@ -1,4 +1,4 @@
-// Flicker system
+// Flickering
 function triggerFlicker() {
     const header = document.querySelector('.header-link h1');
     if (!header) return;
@@ -12,7 +12,7 @@ function triggerFlicker() {
 }
 triggerFlicker();
 
-// Footer domain grabber
+// Domain grabber
 function updateFooterSlug() {
     const rawHostname = window.location.hostname || "localhost";
     const hostname = rawHostname.replace(/^\[|\]$/g, '');
